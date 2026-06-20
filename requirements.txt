@@ -1,4 +1,15 @@
+# Runtime dependencies installed by the Colab notebook (!pip install -q ...)
 groq==1.1.2
-gradio==6.11.0
 python-dotenv==1.0.1
-requests==2.33.1
+
+# Pre-installed on Colab — listed here for local reproducibility
+torch>=2.0.0
+transformers>=4.40.0
+datasets>=2.18.0
+scikit-learn>=1.4.0
+pandas>=2.0.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+
+# Stretch feature: deployed Gradio interface (optional)
+gradio==6.11.0
